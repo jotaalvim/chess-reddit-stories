@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Chess Reddit Stories</title>
+  <meta name="description" content="Privacy Policy for chess-stories-manager, including how TikTok account data is used.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <a class="brand" href="index.html">Chess Reddit Stories</a>
+      <nav aria-label="Site">
+        <a href="index.html">Home</a>
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta"><strong>Effective date:</strong> 28 November 2026</p>
+    <p>This policy describes how <strong>João Alvim</strong> (<a href="https://github.com/jotaalvim">github.com/jotaalvim</a>) handles information in <strong>chess-stories-manager</strong>. He runs it himself, on his own computer. There is no company. It is not a service other people sign up for.</p>
+    <p>He uses it to schedule and publish his own auto-generated chess videos to his own TikTok, Instagram, YouTube, and Reddit accounts, and to read comments and metrics on those posts. It only uses accounts he connects through each platform’s official sign-in (OAuth).</p>
+
+    <h2>Who this covers</h2>
+    <ul>
+      <li>João, the person who connects the accounts.</li>
+      <li>People who comment on his posts. Those comments are public on the platform. The dashboard keeps a local copy so he can read them and reply.</li>
+    </ul>
+
+    <h2>What is stored</h2>
+    <p>Data stays in a SQLite database on his computer, except for the video files, which stay in a folder on that same computer. OAuth access tokens and refresh tokens are stored encrypted.</p>
+    <p>The database holds:</p>
+    <ul>
+      <li>basic profile details the platform returns, such as display name and account id;</li>
+      <li>videos he imports (title, description, hashtags) and the captions he publishes;</li>
+      <li>comments on his own posts: the text, the author’s display name, an author id when the platform sends one, a like count, and the time;</li>
+      <li>reply drafts, and the replies he sends;</li>
+      <li>metrics for his posts, such as views, likes, comments, and shares, as each platform provides them;</li>
+      <li>a short local log of what the dashboard did.</li>
+    </ul>
+    <p>On Reddit, the inbox is read so replies to his own posts can be stored. Other inbox messages are not saved.</p>
+    <p>If he turns on reply drafts, comment text is sent to Anthropic as described below. That option can be left off. The rest of the dashboard works without it.</p>
+    <p>An optional browser helper, off unless he turns it on, keeps a logged-in browser profile on the same computer so it can read TikTok comments and like or reply on his own posts. Account passwords are not stored. If that helper fails, it may save a screenshot on the same computer to show what went wrong.</p>
+
+    <h2>How it is used</h2>
+    <ul>
+      <li>to stay signed in to the accounts he connected;</li>
+      <li>to publish videos he scheduled;</li>
+      <li>to show him comments and metrics on his own posts;</li>
+      <li>to draft replies for him to approve, edit, or discard before anything is sent.</li>
+    </ul>
+    <p>It is not used for advertising, and it is not sold.</p>
+
+    <h2>TikTok</h2>
+    <p>When João connects his own TikTok account, the dashboard uses that connection only to:</p>
+    <ul>
+      <li>read basic profile information, such as his display name and account id;</li>
+      <li>publish videos he chooses to post;</li>
+      <li>list his own videos.</li>
+    </ul>
+    <p>That TikTok information is not sold and is not shared with any third party. It is sent only to TikTok, so those actions can happen. It is not used for advertising, and it is not used to act on anyone else’s account.</p>
+
+    <h2>Who else receives it</h2>
+    <p>He does not sell personal information and does not share it with third parties for their own use.</p>
+    <p>Information leaves his computer only in these cases:</p>
+    <ul>
+      <li>The videos, captions, and API calls needed to publish, to list his own videos, to read comments, and to read metrics go to the platform he is posting on: TikTok, Meta (Instagram), Google (YouTube), or Reddit.</li>
+      <li>If reply drafts are enabled, the comment text, the commenter’s display name, the video title, and any parent comment needed for context are sent to Anthropic’s API so it can draft a reply. The draft comes back to the dashboard. He reviews it before it is posted.</li>
+    </ul>
+    <p>No other service receives this data.</p>
+
+    <h2>How long it is kept</h2>
+    <p>It stays on his computer until he deletes it. Removing a connected account in the dashboard deletes that account’s tokens. After a video is published he can delete the video file; the database row (caption, comments, metrics) can remain until he deletes that too.</p>
+
+    <h2>Revoking access</h2>
+    <p>Access can be revoked at any time in each platform’s own settings (TikTok, Instagram, YouTube/Google, and Reddit). Revoking access stops the dashboard from calling that platform. Tokens already stored are removed when the account is disconnected in the dashboard, or when deletion is requested as below.</p>
+
+    <h2>Asking for deletion</h2>
+    <p>To ask João to delete data the dashboard has stored — for example a comment — open a GitHub issue:</p>
+    <p><a href="https://github.com/jotaalvim/chess-stories-manager/issues">github.com/jotaalvim/chess-stories-manager/issues</a></p>
+    <p>He will delete the matching rows from the local database. The database is on his computer, so deletion happens there. Copies that still exist on TikTok, Instagram, YouTube, or Reddit stay on that platform until they are removed there.</p>
+
+    <h2>Children</h2>
+    <p>The dashboard is a personal tool for his own accounts. It is not aimed at children. The only information it may hold about a child is a comment that child posted publicly on one of his videos. A parent can ask for that comment to be deleted using the contact below.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the effective date at the top will change and the new text will replace this page.</p>
+
+    <h2>Contact</h2>
+    <p>João Alvim, by GitHub issue: <a href="https://github.com/jotaalvim/chess-stories-manager/issues">github.com/jotaalvim/chess-stories-manager/issues</a></p>
+    <p>See also the <a href="terms.html">Terms of Service</a>.</p>
+  </main>
+  <footer class="site-footer">
+    <p>João Alvim · <a href="https://github.com/jotaalvim">github.com/jotaalvim</a></p>
+  </footer>
+</body>
+</html>
